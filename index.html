@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lakshmi P – PHP & Backend Developer</title>
+<meta name="description" content="Portfolio of Lakshmi P, PHP and backend developer with 4 years of experience in Symfony, Laravel, NestJS, Node.js and AWS.">
+<style>
+:root{--bg:#f8fafc;--surface:#fff;--text:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#2563eb;--accent-soft:#dbeafe;--hero1:#1e3a8a;--hero2:#2563eb;--hero-text:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1120;--surface:#131c31;--text:#e5e7eb;--muted:#94a3b8;--line:#243049;--accent:#60a5fa;--accent-soft:#1e3a5f;--hero1:#0f1d44;--hero2:#1d4ed8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1120;--surface:#131c31;--text:#e5e7eb;--muted:#94a3b8;--line:#243049;--accent:#60a5fa;--accent-soft:#1e3a5f;--hero1:#0f1d44;--hero2:#1d4ed8;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+nav b{font-size:17px}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav ul a{color:var(--muted);font-size:14px;white-space:nowrap}
+nav ul a:hover{color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:var(--hero-text);padding:72px 0 64px}
+.hero small{letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-size:13px}
+.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:10px 0 14px}
+.hero p{max-width:640px;font-size:18px;opacity:.95;margin:0 0 26px}
+.btn{display:inline-block;padding:11px 22px;border-radius:10px;font-weight:600;font-size:15px;margin:0 10px 10px 0}
+.btn.p{background:#fff;color:#1e3a8a}
+.btn.s{border:1.5px solid rgba(255,255,255,.7);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-34px;position:relative}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.stat b{display:block;font-size:28px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:56px 0 8px}
+h2{font-size:26px;margin:0 0 6px}
+h2+.lead{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 2px;font-size:18px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:10px}
+.card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tag{background:var(--accent-soft);color:var(--accent);font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:999px}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:22px}
+.tl .item{position:relative;margin-bottom:22px}
+.tl .item::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl h3{margin:0;font-size:17px}
+.skills .card h3{font-size:15px;color:var(--accent);margin-bottom:8px}
+.contact{text-align:center;padding-bottom:56px}
+.contact .card{max-width:620px;margin:0 auto}
+.contact p{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:22px 0 28px;border-top:1px solid var(--line)}
+@media(max-width:640px){nav b{display:none}.hero{padding:48px 0 56px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Lakshmi P</b>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#devops">DevOps</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<small>Bengaluru, India</small>
+<h1>Lakshmi P</h1>
+<p>PHP &amp; Backend Developer building secure, scalable APIs and web platforms with Symfony, Laravel, NestJS and Node.js, deployed on AWS and Docker.</p>
+<a class="btn p" href="#contact">Get in touch</a><a class="btn s" href="#projects">View projects</a><a class="btn s" href="https://github.com/Lakshmiparamesh" target="_blank" rel="noopener">GitHub</a><a class="btn s" href="https://www.linkedin.com/in/lakshmi-p-597964248/" target="_blank" rel="noopener">LinkedIn</a>
+</div></header>
+
+<main class="wrap">
+<div class="stats">
+<div class="stat"><b>4+</b><span>Years of experience</span></div>
+<div class="stat"><b>10+</b><span>Projects delivered</span></div>
+<div class="stat"><b>4</b><span>Backend frameworks</span></div>
+<div class="stat"><b>AWS</b><span>Docker · Jenkins CI/CD</span></div>
+</div>
+
+<section id="about"><h2>About me</h2>
+<p class="lead">Backend engineer focused on clean APIs, secure authentication and reliable deployments.</p>
+<div class="card"><p style="margin:0">I’m a PHP developer with 4 years of hands-on experience building high-performance APIs and scalable backend systems. I work across Symfony, Laravel, NestJS and Node.js, manage MySQL and MongoDB databases, and secure applications with JWT, OAuth and role-based access control. I also have practical DevOps experience with AWS, Docker and Jenkins, and I enjoy continuously learning new tools and best practices. I hold an MCA from Bangalore University.</p></div></section>
+
+<section id="skills" class="skills"><h2>Technical skills</h2>
+<p class="lead">Tools and technologies I use day to day.</p>
+<div class="grid">
+<div class="card"><h3>Languages</h3><div class="tags"><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">JavaScript</span></div></div>
+<div class="card"><h3>Frameworks</h3><div class="tags"><span class="tag">Symfony</span><span class="tag">Laravel</span><span class="tag">NestJS</span><span class="tag">Node.js</span><span class="tag">Next.js</span></div></div>
+<div class="card"><h3>Front-end</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Bootstrap</span><span class="tag">Twig</span></div></div>
+<div class="card"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">SQL Server (SSMS)</span></div></div>
+<div class="card"><h3>API &amp; Security</h3><div class="tags"><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">OAuth</span><span class="tag">RBAC</span><span class="tag">JSON</span></div></div>
+<div class="card"><h3>Cloud &amp; DevOps</h3><div class="tags"><span class="tag">AWS EC2/S3/VPC/EBS</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">Nginx</span><span class="tag">cPanel</span></div></div>
+<div class="card"><h3>Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span><span class="tag">Swagger</span></div></div>
+</div></section>
+
+<section id="experience"><h2>Experience</h2>
+<p class="lead">Where I’ve worked.</p>
+<div class="tl">
+<div class="item"><h3>PHP Developer · Sagacious Infosystems</h3><div class="meta">Bangalore · Dec 2024 – Present</div></div>
+<div class="item"><h3>Backend Developer · Detrans Solutions LLP</h3><div class="meta">Bangalore · Feb 2023 – Dec 2024</div></div>
+<div class="item"><h3>Intern · Obii Kriationz</h3><div class="meta">Bangalore · Jul 2022 – Jan 2023</div></div>
+</div></section>
+
+<section id="projects"><h2>Featured projects</h2>
+<p class="lead">Selected backend and full-stack work.</p>
+<div class="grid">
+<div class="card"><h3>Project Center</h3><div class="meta">Aug 2025 – Present · PHP Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">Manages the project lifecycle from lead to delivery with Sales, Admin and Manager roles and an approval workflow.</p>
+<ul><li>Role-based access control and OAuth sign-in</li><li>Process automation in Symfony controllers</li></ul>
+<div class="tags"><span class="tag">Symfony</span><span class="tag">Twig</span><span class="tag">OAuth</span><span class="tag">RBAC</span></div></div>
+
+<div class="card"><h3>Payroll Management System</h3><div class="meta">Apr 2025 – Jul 2025 · PHP Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">HR uploads monthly salary receipts; employees log in securely to download them.</p>
+<ul><li>Admin panel for pending payments and payment history</li><li>Role-based access for HR, managers and employees</li></ul>
+<div class="tags"><span class="tag">Symfony</span><span class="tag">Twig</span><span class="tag">RBAC</span></div></div>
+
+<div class="card"><h3>Invoice Generator</h3><div class="meta">Dec 2024 – Apr 2025 · PHP Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">Multi-company invoicing and payment tracking with unlimited companies and vendors.</p>
+<ul><li>Invoice PDFs, receipts and partial-payment receipts</li><li>Paid, unpaid and partially paid status with due dates</li></ul>
+<div class="tags"><span class="tag">Symfony</span><span class="tag">Twig</span><span class="tag">MySQL</span></div></div>
+
+<div class="card"><h3>Krishi Sampark</h3><div class="meta">Aug 2024 – Dec 2024 · Backend Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">Driver–rider matching and trip management backend with dynamic fare calculation.</p>
+<ul><li>JWT authentication with custom RBAC guards</li><li>Schema design, migrations and query optimization</li></ul>
+<div class="tags"><span class="tag">NestJS</span><span class="tag">TypeORM</span><span class="tag">MySQL</span><span class="tag">JWT</span></div></div>
+
+<div class="card"><h3>Shubhaprada</h3><div class="meta">Jun 2023 – Jun 2024 · Backend Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">E-commerce platform for saree sales with user and admin modules.</p>
+<ul><li>REST APIs for search, orders and payments</li><li>Admin-editable home page; CSRF protection and input validation</li></ul>
+<div class="tags"><span class="tag">Symfony</span><span class="tag">REST</span><span class="tag">MySQL</span><span class="tag">cPanel</span></div></div>
+
+<div class="card"><h3>VerifyCatch</h3><div class="meta">Full Stack Developer</div>
+<p style="margin:0;color:var(--muted);font-size:15px">Email verification application with a Node.js and AWS backend and a Next.js frontend.</p>
+<div class="tags"><span class="tag">Node.js</span><span class="tag">AWS</span><span class="tag">Next.js</span></div></div>
+</div>
+<p style="margin-top:18px;color:var(--muted)"><b>Also contributed to:</b> Infodepots, Lorann, GlobalEmailLists, InfoSB4B and NPI Mark.</p></section>
+
+<section id="devops"><h2>DevOps experience</h2>
+<p class="lead">Hands-on infrastructure and deployment work.</p>
+<div class="grid">
+<div class="card"><h3>Docker</h3><p style="margin:0;color:var(--muted);font-size:15px">Images, containers, volumes and networks; custom Nginx image deployed with Docker Compose and pushed to Docker Hub.</p></div>
+<div class="card"><h3>AWS EC2 &amp; VPC</h3><p style="margin:0;color:var(--muted);font-size:15px">Nginx on EC2, EBS volumes and snapshots, and a manually built VPC with gateways, subnets and route tables.</p></div>
+<div class="card"><h3>Jenkins CI/CD</h3><p style="margin:0;color:var(--muted);font-size:15px">Jenkins on EC2 with GitHub webhooks triggering automatic builds and emailed build results.</p></div>
+<div class="card"><h3>Git &amp; GitHub</h3><p style="margin:0;color:var(--muted);font-size:15px">Merge, rebase and stash workflows; authentication with Personal Access Tokens and SSH.</p></div>
+</div></section>
+
+<section id="education"><h2>Education &amp; certifications</h2>
+<p class="lead">&nbsp;</p>
+<div class="grid">
+<div class="card"><h3>MCA</h3><div class="meta">Bangalore University · 2020 – 2022</div></div>
+<div class="card"><h3>Certifications</h3><ul style="margin-top:0"><li>Laravel Framework – Obii Kriationz</li><li>Basic Computers, Digital Marketing, Entrepreneurship – Career Connect Programme</li></ul></div>
+</div></section>
+
+<section id="contact" class="contact"><h2>Let’s work together</h2>
+<p>Open to backend and PHP developer opportunities.</p>
+<div class="card">
+<p style="margin:0 0 16px">📍 Bengaluru, Karnataka 560067</p>
+<a class="btn p" style="background:var(--accent);color:#fff" href="mailto:laxmiagcl29@gmail.com">laxmiagcl29@gmail.com</a>
+<a class="btn p" style="background:var(--accent-soft);color:var(--accent)" href="tel:+917899007291">+91 7899007291</a>
+<a class="btn p" style="background:var(--accent-soft);color:var(--accent)" href="https://github.com/Lakshmiparamesh" target="_blank" rel="noopener">GitHub</a>
+<a class="btn p" style="background:var(--accent-soft);color:var(--accent)" href="https://www.linkedin.com/in/lakshmi-p-597964248/" target="_blank" rel="noopener">LinkedIn</a>
+</div></section>
+</main>
+<footer>© 2026 Lakshmi P</footer>
+</body>
+</html>
